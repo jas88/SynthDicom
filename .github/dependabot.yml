@@ -5,6 +5,13 @@ updates:
     schedule:
       interval: "weekly"
       day: "sunday"
+    groups:
+      # The static generator emits code against YamlDotNet's interfaces, so the
+      # two must move together: a YamlDotNet bump on its own can fail to build.
+      yamldotnet:
+        patterns:
+          - "YamlDotNet"
+          - "Vecc.YamlDotNet.*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
