@@ -30,8 +30,8 @@
     <!-- BadDicom Dependencies -->
     <PackageVersion Include="CommandLineParser" Version="2.9.1" />
     <PackageVersion Include="DicomTypeTranslation" Version="5.0.1" />
-    <PackageVersion Include="Vecc.YamlDotNet.Analyzers.StaticGenerator" Version="18.1.0" />
-    <PackageVersion Include="YamlDotNet" Version="18.1.0" />
+    <PackageVersion Include="Vecc.YamlDotNet.Analyzers.StaticGenerator" Version="18.1.1" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
 
     <!-- Transitive security pins -->
     <!-- FAnsiSql.Legacy (via DicomTypeTranslation) 3.7.0 brings patched drivers: MySqlConnector 2.6.2 (GHSA-473q-m89c-ghf8),
